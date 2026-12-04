@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Sources of spatial data – Digital mapping for the humanities and the social sciences - HIST8872</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -24,7 +27,6 @@ ul.task-list li input[type="checkbox"] {
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -52,15 +54,14 @@ div.csl-indent {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7880cef56e955c5515e49ec1267627d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-101e0f98b87bbe2e90e74b13a7dcdce5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -100,8 +101,6 @@ div.csl-indent {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Digital mapping for the humanities and the social sciences - HIST8872</span>
     </a>
@@ -189,8 +188,8 @@ div.csl-indent {
 </header>
 
 
-<p>Below you can find a curated set of varied datasets that you can use for the class assignment and your own research projects. Please make sure to read the underlying documentation describing the information. The list is obviously highly selected based on my own interests and availability, so you are also free to choose your own sources.</p>
-<p>Different R packages also make it easy to import spatial objects. For instance, the packages <code>geodata</code>, <code>spData</code>, <code>rnaturalearth</code> or <code>maps</code> facilitate access to climate, crops, elevation, land use, soil, administrative boundaries and other data (<span class="citation" data-cites="moraga2023">Moraga (<a href="#ref-moraga2023" role="doc-biblioref">2023</a>)</span> surveys some of these packages <a href="https://www.paulamoraga.com/book-spatial/r-packages-to-download-open-spatial-data.html">here</a>). National agencies will also have shapefiles with all settlements and many other spatial features. <a href="https://www.geonorge.no">GeoNorge</a>, for instance, provides thousands of shapefiles and raster files for Norway.</p>
+<p>Below you can find a curated set of varied data sets that you can use for the class assignment and your own research projects. Please make sure to read the underlying documentation describing the information. The list is obviously highly selected based on my own interests and availability, so you are also free to choose your own sources.</p>
+<p>Different R packages also make it easy to import spatial objects. For instance, the packages <code>geobounds</code>, <code>geodata</code>, <code>spData</code>, <code>rnaturalearth</code> or <code>maps</code> facilitate access to administrative boundaries, climate, crops, elevation, land use, soil, and many other spatial data (<span class="citation" data-cites="moraga2023">Moraga (<a href="#ref-moraga2023" role="doc-biblioref">2023</a>)</span> surveys some of these packages <a href="https://www.paulamoraga.com/book-spatial/r-packages-to-download-open-spatial-data.html">here</a>). National agencies will also have shapefiles with all settlements and many other spatial features. <a href="https://www.geonorge.no">GeoNorge</a>, for instance, provides thousands of shapefiles and raster files for Norway.</p>
 <section id="shapefiles" class="level2">
 <h2 class="anchored" data-anchor-id="shapefiles">Shapefiles</h2>
 <ul>
@@ -222,7 +221,7 @@ div.csl-indent {
 <section id="aerial-imagery-satellite-images" class="level2">
 <h2 class="anchored" data-anchor-id="aerial-imagery-satellite-images">Aerial imagery / Satellite images</h2>
 <p>Recent examples using historical aerial photographs are <span class="citation" data-cites="sylvester2012">Sylvester and Rupley (<a href="#ref-sylvester2012" role="doc-biblioref">2012</a>)</span>, <span class="citation" data-cites="midgley2017">Midgley and Tonkin (<a href="#ref-midgley2017" role="doc-biblioref">2017</a>)</span>, <span class="citation" data-cites="pinol2018">Pinol (<a href="#ref-pinol2018" role="doc-biblioref">2018</a>)</span>, <span class="citation" data-cites="carvalho2021">Carvalho et al. (<a href="#ref-carvalho2021" role="doc-biblioref">2021</a>)</span> and <span class="citation" data-cites="llena2023">Llena and Vericat (<a href="#ref-llena2023" role="doc-biblioref">2023</a>)</span> that track the temporal evolution of urban areas, crop fields, glacial dynamics, coastal erosion and forest cover (and land abandonment).</p>
-<p>On using satellite imagery check <span class="citation" data-cites="donaldson2016">Donaldson and Storeygard (<a href="#ref-donaldson2016" role="doc-biblioref">2016</a>)</span> and <span class="citation" data-cites="wuepper2025">Wuepper, Agumba Oluoch, and Hadi (<a href="#ref-wuepper2025" role="doc-biblioref">2025</a>)</span>.</p>
+<p>On using satellite imagery check <span class="citation" data-cites="donaldson2016">Donaldson and Storeygard (<a href="#ref-donaldson2016" role="doc-biblioref">2016</a>)</span> and <span class="citation" data-cites="wuepper2025">Wuepper et al. (<a href="#ref-wuepper2025" role="doc-biblioref">2025</a>)</span>.</p>
 </section>
 <section id="scanned-historical-maps" class="level2">
 <h2 class="anchored" data-anchor-id="scanned-historical-maps">Scanned historical maps</h2>
@@ -234,10 +233,10 @@ div.csl-indent {
 <li><p>The <a href="https://www.loc.gov/maps/collections">Library of Congress Map Collections</a></p></li>
 </ul>
 <p>Check also this blogpost on <a href="https://www.broadstreet.blog/p/finding-historical-data-iv-a-post-with-cool-maps">Finding historical data IV: A post with cool maps</a>.</p>
-<p>As examples of projects geo-referencing old maps, see the <a href="https://www.degruyter.com/document/doi/10.1515/jbwg-2023-0007/html?lang=en">Viabundus Project</a> <span class="citation" data-cites="holterman2023">(<a href="#ref-holterman2023" role="doc-biblioref">Holterman and Huang 2023</a>)</span>. See also <span class="citation" data-cites="heblich2021">Heblich, Trew, and Zylberberg (<a href="#ref-heblich2021" role="doc-biblioref">2021</a>)</span>, <span class="citation" data-cites="redding2024">Redding and Sturm (<a href="#ref-redding2024" role="doc-biblioref">2024</a>)</span>, <span class="citation" data-cites="siodla2015">Siodla (<a href="#ref-siodla2015" role="doc-biblioref">2015</a>)</span> and <span class="citation" data-cites="hornbeck2017">Hornbeck and Keniston (<a href="#ref-hornbeck2017" role="doc-biblioref">2009</a>)</span>.</p>
+<p>As examples of projects geo-referencing old maps, see the <a href="https://www.degruyter.com/document/doi/10.1515/jbwg-2023-0007/html?lang=en">Viabundus Project</a> <span class="citation" data-cites="holterman2023">(<a href="#ref-holterman2023" role="doc-biblioref">Holterman and Huang 2023</a>)</span>. See also <span class="citation" data-cites="heblich2021">Heblich et al. (<a href="#ref-heblich2021" role="doc-biblioref">2021</a>)</span>, <span class="citation" data-cites="redding2024">Redding and Sturm (<a href="#ref-redding2024" role="doc-biblioref">2024</a>)</span>, <span class="citation" data-cites="siodla2015">Siodla (<a href="#ref-siodla2015" role="doc-biblioref">2015</a>)</span> and <span class="citation" data-cites="hornbeck2017">Hornbeck and Keniston (<a href="#ref-hornbeck2017" role="doc-biblioref">2009</a>)</span>.</p>
 <p>More examples can be found in these blog posts by <a href="https://broadstreet.blog/2021/03/01/finding-historical-data-iv-a-post-with-cool-maps/">Alexandra Cirone</a> and <a href="https://broadstreet.blog/2021/10/06/maps-as-data-ec365/">James Feigenbaum</a>.</p>
-<p>Digitising old maps involves two steps: (1) geo-referencing a historical map, that is, adding real-world spatial coordinates, and (2) digitising the spatial features you are interested in using dots, lines or polygons (creating a shapefile). Although this process can be done using R, it is more intuitive using specific GIS software such as <a href="https://qgis.org">QGIS</a> or <a href="https://arcgis.com/index.html">ArcGIS</a>. The <a href="https://programminghistorian.org/en/lessons/vector-layers-qgis">Programming Historian</a> and the <a href="https://geospatialhistorian.wordpress.com">Geospatial Historian</a> offer great tutorials both in QGIS and ArcGIS <span class="citation" data-cites="clifford2013 gregory2007">(<a href="#ref-clifford2013" role="doc-biblioref">Clifford, MacFadyen, and Macfarlane 2013</a>; see also <a href="#ref-gregory2007" role="doc-biblioref">Gregory and Ell 2007</a>)</span>.</p>
-<p>Manually digitising points, lines or polygons is time-consuming. Advances in computational methods enable automatically extracting digital versions from scanned images of historical maps (or aerial images). More details in <span class="citation" data-cites="hosseini2021">Hosseini et al. (<a href="#ref-hosseini2021" role="doc-biblioref">2021</a>)</span>, <span class="citation" data-cites="combes2022">Combes, Gobillon, and Zylberberg (<a href="#ref-combes2022" role="doc-biblioref">2022</a>)</span>, <span class="citation" data-cites="litvine2024">A. D. Litvine et al. (<a href="#ref-litvine2024" role="doc-biblioref">2024</a>)</span>, or <span class="citation" data-cites="mcdonough2024">McDonough (<a href="#ref-mcdonough2024" role="doc-biblioref">2024</a>)</span>.</p>
+<p>Digitising old maps involves two steps: (1) geo-referencing a historical map, that is, adding real-world spatial coordinates, and (2) digitising the spatial features you are interested in using dots, lines or polygons (creating a shapefile). Although this process can be done using R, it is more intuitive using specific GIS software such as <a href="https://qgis.org">QGIS</a> or <a href="https://arcgis.com/index.html">ArcGIS</a>. The <a href="https://programminghistorian.org/en/lessons/vector-layers-qgis">Programming Historian</a> and the <a href="https://geospatialhistorian.wordpress.com">Geospatial Historian</a> offer great tutorials both in QGIS and ArcGIS <span class="citation" data-cites="clifford2013 gregory2007">(<a href="#ref-clifford2013" role="doc-biblioref">Clifford et al. 2013</a>; see also <a href="#ref-gregory2007" role="doc-biblioref">Gregory and Ell 2007</a>)</span>.</p>
+<p>Manually digitising points, lines or polygons is time-consuming. Advances in computational methods enable automatically extracting digital versions from scanned images of historical maps (or aerial images). More details in <span class="citation" data-cites="hosseini2021">Hosseini et al. (<a href="#ref-hosseini2021" role="doc-biblioref">2021</a>)</span>, <span class="citation" data-cites="combes2022">Combes et al. (<a href="#ref-combes2022" role="doc-biblioref">2022</a>)</span>, <span class="citation" data-cites="litvine2024">Litvine et al. (<a href="#ref-litvine2024" role="doc-biblioref">2024</a>)</span>, or <span class="citation" data-cites="mcdonough2024">McDonough (<a href="#ref-mcdonough2024" role="doc-biblioref">2024</a>)</span>.</p>
 </section>
 <section id="historical-shapefiles-rasters" class="level2">
 <h2 class="anchored" data-anchor-id="historical-shapefiles-rasters">Historical shapefiles / rasters</h2>
@@ -246,7 +245,7 @@ div.csl-indent {
 <li><p>The <a href="https://chgis.fas.harvard.edu">China Historical GIS</a> with placenames and administrative units for the Chinese Dynasties.</p></li>
 <li><p>The <a href="http://www.geog.port.ac.uk/hist-bound/project_rep/proj_gbhgis.htm">Great Britain Historical GIS</a> supplying administrative boundaries since the early 19th century.</p></li>
 <li><p>The US <a href="https://www.nhgis.org">National Historical Geographic Information System</a> containing all levels of U.S. census geography, including states, counties, tracts, and blocks, from 1790 through the present).</p></li>
-<li><p>The <a href="https://zenodo.org/records/3727274">French Historical GIS, 1700-2020</a> (including administrative units, transportation networks, etc.; <span class="citation" data-cites="litvine2023">A. Litvine et al. (<a href="#ref-litvine2023" role="doc-biblioref">2023</a>)</span>). See also the <a href="https://mpra.ub.uni-muenchen.de/103304/">Mapping the Third Republic. A Geographic Information System of France (1870–1940)</a> <span class="citation" data-cites="gay2020">(<a href="#ref-gay2020" role="doc-biblioref">Gay 2020</a>)</span>.</p></li>
+<li><p>The <a href="https://zenodo.org/records/3727274">French Historical GIS, 1700-2020</a> (including administrative units, transportation networks, etc.; <span class="citation" data-cites="litvine2023">Litvine et al. (<a href="#ref-litvine2023" role="doc-biblioref">2023</a>)</span>). See also the <a href="https://mpra.ub.uni-muenchen.de/103304/">Mapping the Third Republic. A Geographic Information System of France (1870–1940)</a> <span class="citation" data-cites="gay2020">(<a href="#ref-gay2020" role="doc-biblioref">Gay 2020</a>)</span>.</p></li>
 <li><p>Historical regional boundaries and transportation infraestructure in Europe since the mid-19th century <span class="citation" data-cites="marti2023">(<a href="#ref-marti2023" role="doc-biblioref">Martí-Henneberg 2023</a>)</span>.</p></li>
 </ul>
 <p>Likewise, different websites have collected lists of national historical GIS, as well as examples of projects using GIS tools, such as <a href="http://www.hgis.org.uk/resources.htm">The Historical GIS Research Network</a> or <a href="https://geospatialhistorian.wordpress.com/finding-data/">Geospatial Historian</a>.</p>
@@ -266,7 +265,7 @@ div.csl-indent {
 <li><p><a href="https://github.com/tudor-networks-of-power/code/tree/main/TNP_DATA">Tudor Network of Power</a> <span class="citation" data-cites="tnp2023">(<a href="#ref-tnp2023" role="doc-biblioref">Ahnert et al. 2023</a>)</span>. This data contains all (surviving) items of correspondence in the Tudor State Papers (1509-1603), which are the official government records of the Tudor period in England. As explained by the authors <span class="citation" data-cites="ahnert-etal2023">(<a href="#ref-ahnert-etal2023" role="doc-biblioref">Ahnert and Ahnert 2023</a>)</span>, data cleaning and curation constituted a significant effort. As well as more traditional quantitative methods, this data set is suited for the network analysis.</p></li>
 <li><p><a href="https://www.kaggle.com/usaf/vietnam-war-bombing-operations">Theater History of Operations Reports</a> provides 4,8 million observations defined by the position of an aircraft bombing a particular target in the Vietnam War between 1965 and 1975.</p></li>
 <li><p><a href="https://medialab.github.io/bhht-datascape/#about">A brief history of human time</a> <span class="citation" data-cites="laouenan2022">(<a href="#ref-laouenan2022" role="doc-biblioref">Laouenan et al. 2022</a>)</span>. This database includes information on 2.2 million notable individuals born between 3500BC and 2020 (5,500 years of human history) collected from Wikipedia and other secondary sources. As well as dates of birth and death, the data set includes place of birth and other features characterising these individuals (when available). As the authors document, Anglo-Saxon personalities are over-represented due to the bias naturally present in existing projects based on the English edition of Wikipedia. See also <span class="citation" data-cites="schich-etal2014">Schich et al. (<a href="#ref-schich-etal2014" role="doc-biblioref">2014</a>)</span> who used the dates of birth and death of a subsample of this data (150,000 notable individuals) to map the evolution of European cultural history during the last 2,000 years.</p></li>
-<li><p><a href="https://perso.uclouvain.be/david.delacroix/menushiny.html">Academich scholars and literati in Medieval and Early Modern Europe</a> <span class="citation" data-cites="delacroix2021">(<a href="#ref-delacroix2021" role="doc-biblioref">De La Croix, n.d.</a>)</span>. Relational database on around 83,000 scholars and literati active in European Academia between 1000 and 1800. As well as place and year of birth and details, it details to which institutions these individuals belonged (universities, scientific academies, etc.). See <span class="citation" data-cites="delacroix2025a">De La Croix, Scebba, and Zanardello (<a href="#ref-delacroix2025a" role="doc-biblioref">2025</a>)</span> and <span class="citation" data-cites="delacroix2025b">De La Croix and Morault (<a href="#ref-delacroix2025b" role="doc-biblioref">2025</a>)</span> for two applications using social network analysis.</p></li>
+<li><p><a href="https://perso.uclouvain.be/david.delacroix/menushiny.html">Academich scholars and literati in Medieval and Early Modern Europe</a> <span class="citation" data-cites="delacroix2021">(<a href="#ref-delacroix2021" role="doc-biblioref">De La Croix, n.d.</a>)</span>. Relational database on around 83,000 scholars and literati active in European Academia between 1000 and 1800. As well as place and year of birth and details, it details to which institutions these individuals belonged (universities, scientific academies, etc.). See <span class="citation" data-cites="delacroix2025a">De La Croix et al. (<a href="#ref-delacroix2025a" role="doc-biblioref">2025</a>)</span> and <span class="citation" data-cites="delacroix2025b">De La Croix and Morault (<a href="#ref-delacroix2025b" role="doc-biblioref">2025</a>)</span> for two applications using social network analysis.</p></li>
 </ul>
 <p>Again, a targeted online search may yield results specific to your interests. Although searching for area and period of study is always useful, many topics are also very well covered: population, education <span class="citation" data-cites="cappelli2023">(<a href="#ref-cappelli2023" role="doc-biblioref">Cappelli et al. 2025</a>)</span>, social conflicts <span class="citation" data-cites="chambru2022">(<a href="#ref-chambru2022" role="doc-biblioref">Chambru and Maneuvrier-Hervieu 2022</a>)</span>, lighthouses <span class="citation" data-cites="bogart2022">(<a href="#ref-bogart2022" role="doc-biblioref">Bogart et al. 2022</a>)</span>, sailing routes and wrecks (<a href="https://www.keynesfund.econ.cam.ac.uk/projects/lighthouses-economics-redivivus-analysis">here</a>), to mention only a few.</p>
 <p>Another alternative is to rely on contemporary shapefiles. Physical features (i.e.&nbsp;rivers, coastlines, etc.) are not likely to have changed much, so you easily find appropriate GIS files online or any national agency. Likewise, many historical locations (i.e.&nbsp;settlements, regional entities, etc.) still exist and are contained in contemporary geo-referenced databases.</p>
@@ -291,12 +290,12 @@ div.csl-indent {
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-ahnert-etal2023" class="csl-entry" role="listitem">
 Ahnert, Ruth, and Sebastian E. Ahnert. 2023. <em>Tudor Networks of Power</em>. Oxford University Press.
 </div>
 <div id="ref-tnp2023" class="csl-entry" role="listitem">
-Ahnert, Ruth, Sebastian E. Ahnert, Jose Cree, and Lotte Fikkers. 2023. <span>“Tudor Networks of Power - Correspondence Network Dataset.”</span> <em>Cliodynamics</em>. Apollo - University of Cambridge Repository. <a href="https://doi.org/10.17863/CAM.99562">https://doi.org/10.17863/CAM.99562</a>.
+Ahnert, Ruth, Sebastian E. Ahnert, Jose Cree, and Lotte Fikkers. 2023. <span>“Tudor Networks of Power - Correspondence Network Dataset.”</span> In <em>Cliodynamics</em>. Apollo - University of Cambridge Repository. <a href="https://doi.org/10.17863/CAM.99562">https://doi.org/10.17863/CAM.99562</a>.
 </div>
 <div id="ref-esparel2022" class="csl-entry" role="listitem">
 Beltrán Tapia, Francisco J., Alfonso Díez Minguela, Víctor Fernández Modrego, Alicia Gómez Tello, Julio Martínez-Galarraga, and Daniel A. Tirado Fabregat. 2022. <span>“ESPAREL. A Look at the Relationship Between Population and Territory in Spain in Historical Perspective.”</span> <em>Documentos de Trabajo de La Asociación Española de Historia Económica</em> 2207.
@@ -320,7 +319,7 @@ Chambru, Cédric, and Paul Maneuvrier-Hervieu. 2022. <span>“Introducing HiSCoD
 Clifford, Jim, Beatrice Alex, Colin M. Coates, Ewan Klein, and Andrew Watson. 2016. <span>“Geoparsing History: Locating Commodities in Ten Million Pages of Nineteenth-Century Sources.”</span> <em>Historical Methods: A Journal of Quantitative and Interdisciplinary History</em> 49 (3): 115—131.
 </div>
 <div id="ref-clifford2013" class="csl-entry" role="listitem">
-Clifford, Jim, Josh MacFadyen, and Daniel Macfarlane. 2013. <span>“Creating New Vector Layers in QGIS 2.0.”</span> https://doi.org/<a href="https://doi.org/10.46430/phen0034">https://doi.org/10.46430/phen0034</a>.
+Clifford, Jim, Josh MacFadyen, and Daniel Macfarlane. 2013. <em>Creating New Vector Layers in QGIS 2.0</em>. Vol. 2. https://doi.org/<a href="https://doi.org/10.46430/phen0034">https://doi.org/10.46430/phen0034</a>.
 </div>
 <div id="ref-combes2022" class="csl-entry" role="listitem">
 Combes, Pierre-Philippe, Laurent Gobillon, and Yanos Zylberberg. 2022. <span>“Urban Economics in a Historical Perspective: Recovering Data with Machine Learning.”</span> <em>Regional Science and Urban Economics</em> 94: 103711.
@@ -329,7 +328,7 @@ Combes, Pierre-Philippe, Laurent Gobillon, and Yanos Zylberberg. 2022. <span>“
 Connor, Dylan S., Myron P. Gutmann, Angela Cunningham, Kerri K. Clement, and Stefan Leyk. 2020. <span>“How Entrenched Is the Spatial Structure of Neighborhood Inequality? Evidence from the Integration of Census and Housing Data for Denver from 1940 to 2016.”</span> <em>Annals of the American Association of Geographers</em> 110 (4): 1022–39.
 </div>
 <div id="ref-delacroix2021" class="csl-entry" role="listitem">
-De La Croix, David. n.d. <span>“Scholars and Literati in European Academia Before 1800.”</span> <em>Repertorium Eruditorum Totius Europae 5:35–41</em>. <a href="https://doi.org/10.14428/rete.v5i0/global21">https://doi.org/10.14428/rete.v5i0/global21</a>.
+De La Croix, David. n.d. <span>“Scholars and Literati in European Academia Before 1800.”</span> In <em>Repertorium Eruditorum Totius Europae 5:35–41</em>, vol. 5. <a href="https://doi.org/10.14428/rete.v5i0/global21">https://doi.org/10.14428/rete.v5i0/global21</a>.
 </div>
 <div id="ref-delacroix2025b" class="csl-entry" role="listitem">
 De La Croix, David, and Pauline Morault. 2025. <span>“Winners and Losers from the Protestant Reformation: An Analysis of the Network of European Universities.”</span> <em>Journal of Economic History</em> forthcoming.
@@ -365,19 +364,19 @@ Hosseini, Kasra, Daniel C. S. Wilson, Kaspar Beelen, and Katherine McDonough. 20
 Laouenan, Morgane, Palaash Bhargava, Jean-Benoît Eyméoud, Olivier Gergaud, Guillaume Plique, and Etienne Wasmer. 2022. <span>“A Cross-Verified Database of Notable People, 3500BC-2018AD.”</span> <em>Scientific Data</em> 9 (1): 290. <a href="https://doi.org/10.1038/s41597-022-01369-4">https://doi.org/10.1038/s41597-022-01369-4</a>.
 </div>
 <div id="ref-litvine2024" class="csl-entry" role="listitem">
-Litvine, Alexis D., Arthur Starzec, Rehmana Younis, Yannick Faula, Mickaël Coustaty, Leigh Shaw-Taylor, and Véronique Églin. 2024. <span>“Built-up Areas of Nineteenth-Century Britain. An Integrated Methodology for Extracting High-Resolution Urban Footprints from Historical Maps.”</span> <em>Historical Methods: A Journal of Quantitative and Interdisciplinary History</em> 57 (1): 1–19. <a href="https://doi.org/10.1080/01615440.2024.2324163">https://doi.org/10.1080/01615440.2024.2324163</a>.
+Litvine, Alexis D., Arthur Starzec, Rehmana Younis, et al. 2024. <span>“Built-up Areas of Nineteenth-Century Britain. An Integrated Methodology for Extracting High-Resolution Urban Footprints from Historical Maps.”</span> <em>Historical Methods: A Journal of Quantitative and Interdisciplinary History</em> 57 (1): 1–19. <a href="https://doi.org/10.1080/01615440.2024.2324163">https://doi.org/10.1080/01615440.2024.2324163</a>.
 </div>
 <div id="ref-litvine2023" class="csl-entry" role="listitem">
-Litvine, Alexis, Thomas Thévenin, Isabelle Séguy, and Arthur Starzec. 2023. <span>“French Historical GIS, 1700-2020. Administrative Units, Populations, Transports, Economy.”</span> <em>Zenodo</em>. https://doi.org/<a href="https://doi.org/10.5281/zenodo.3727274">https://doi.org/10.5281/zenodo.3727274</a>.
+Litvine, Alexis, Thomas Thévenin, Isabelle Séguy, and Arthur Starzec. 2023. <span>“French Historical GIS, 1700-2020. Administrative Units, Populations, Transports, Economy.”</span> <em>Zenodo</em>, ahead of print. https://doi.org/<a href="https://doi.org/10.5281/zenodo.3727274">https://doi.org/10.5281/zenodo.3727274</a>.
 </div>
 <div id="ref-llena2023" class="csl-entry" role="listitem">
-Llena, Manel, and Damià Vericat. 2023. <span>“Using Archival Aerial Imagery to Study Landscape Properties and Dynamics.”</span> In <em>Creative Ways to Apply Historical GIS. Promoting Research and Teaching about Europe</em>, edited by Jordi Martí-Henneberg, 87–96. Springer.
+Llena, Manel, and Damià Vericat. 2023. <span>“Using Archival Aerial Imagery to Study Landscape Properties and Dynamics.”</span> In <em>Creative Ways to Apply Historical GIS. Promoting Research and Teaching about Europe</em>, edited by Jordi Martí-Henneberg. Springer.
 </div>
 <div id="ref-marti2023" class="csl-entry" role="listitem">
 Martí-Henneberg, Jordi. 2023. <em>Creative Ways to Apply Historical GIS</em>. Springer.
 </div>
 <div id="ref-mcdonough2024" class="csl-entry" role="listitem">
-McDonough, Katherine. 2024. <span>“Maps as Data.”</span> In <em>Computational Humanities</em>, edited by Lauren Tilton, David Mimno, and Jessica Marie Johnson, 99–126. University of Minnesota Press.
+McDonough, Katherine. 2024. <span>“Maps as Data.”</span> In <em>Computational Humanities</em>, edited by Lauren Tilton, David Mimno, and Jessica Marie Johnson. University of Minnesota Press.
 </div>
 <div id="ref-midgley2017" class="csl-entry" role="listitem">
 Midgley, Nicholas G., and Toby N. Tonkin. 2017. <span>“Geomorphology Reconstruction of Former Glacier Surface Topography from Archive Oblique Aerial Images.”</span> <em>Geomorphology</em> 282: 18–26.
@@ -386,19 +385,19 @@ Midgley, Nicholas G., and Toby N. Tonkin. 2017. <span>“Geomorphology Reconstru
 Moraga, Paula. 2023. <em>Spatial Statistics for Data Science: Theory and Practice with r</em>. Chapman &amp; Hall/CRC.
 </div>
 <div id="ref-mostern2022" class="csl-entry" role="listitem">
-Mostern, Ruth, and Elijah Meeks. 2022. <span>“The Digital Gazetteer of the Song Dynasty.”</span> <a href="http://d-scholarship.pitt.edu/44108/">http://d-scholarship.pitt.edu/44108/</a>.
+Mostern, Ruth, and Elijah Meeks. 2022. <em>The Digital Gazetteer of the Song Dynasty</em>. <a href="http://d-scholarship.pitt.edu/44108/">http://d-scholarship.pitt.edu/44108/</a>.
 </div>
 <div id="ref-petram2024" class="csl-entry" role="listitem">
 Petram, Lodewijk, Marijn Koolen, Melvin Wevers, and Jelle van Lottum. 2024. <span>“Charting Lives and Careers: Enriched Data about the Dutch East India Company’s Eighteenth-Century European Workforce.”</span> <em>Journal of Open Humanities Data</em> 10. <a href="https://doi.org/10.5334/johd.210">https://doi.org/10.5334/johd.210</a>.
 </div>
 <div id="ref-pinol2018" class="csl-entry" role="listitem">
-Pinol, Jean-Luc. 2018. <span>“Geodetic Data and Spatial Photography.”</span> In <em>The Routledge Companion to Spatial History</em>, edited by Ian Gregory, Don DeBats, and Don Lafreniere, 250–70. Routledge.
+Pinol, Jean-Luc. 2018. <span>“Geodetic Data and Spatial Photography.”</span> In <em>The Routledge Companion to Spatial History</em>, edited by Ian Gregory, Don DeBats, and Don Lafreniere. Routledge.
 </div>
 <div id="ref-redding2024" class="csl-entry" role="listitem">
 Redding, Stephen, and Daniel Sturm. 2024. <span>“Neighborhood Effects: Evidence from Wartime Destruction in London.”</span> <em>NBER Working Paper</em> 32333.
 </div>
 <div id="ref-schich-etal2014" class="csl-entry" role="listitem">
-Schich, Maximilian, Chaoming Song, Yong-Yeol Ahn, Alexander Mirsky, Mauro Martino, Albert-László Barabási, and Dirk Helbing. 2014. <span>“A Network Framework of Cultural History.”</span> <em>Science</em> 345 (6196): 558–62.
+Schich, Maximilian, Chaoming Song, Yong-Yeol Ahn, et al. 2014. <span>“A Network Framework of Cultural History.”</span> <em>Science</em> 345 (6196): 558–62.
 </div>
 <div id="ref-siodla2015" class="csl-entry" role="listitem">
 Siodla, James. 2015. <span>“Razing San Francisco: The 1906 Disaster as a Natural Experiment in Urban Redevelopment.”</span> <em>Journal of Urban Economics</em> 89: 48–61.
@@ -410,7 +409,7 @@ Smith, T. D., R. R. Reeves, E. A. Josephson, and J. N. Lund. 2012. <span>“Spat
 Sylvester, Kenneth M., and Eric. S. A. Rupley. 2012. <span>“Revising the Dust Bowl: High Above the Kansas Grasslands.”</span> <em>Environmental History</em> 17 (3): 603–33. <a href="https://doi.org/10.1093/envhis/ems047">https://doi.org/10.1093/envhis/ems047</a>.
 </div>
 <div id="ref-uhl2021" class="csl-entry" role="listitem">
-Uhl, Johannes H., and Weiwei Duan. 2021. <span>“Automating Information Extraction from Large Historical Topographic Map Archives: New Opportunities and Challenges.”</span> In <em>Handbook of Big Geospatial Data</em>, edited by Martin Werner and Yao-Yi Chiang, 509–22. Springer.
+Uhl, Johannes H., and Weiwei Duan. 2021. <span>“Automating Information Extraction from Large Historical Topographic Map Archives: New Opportunities and Challenges.”</span> In <em>Handbook of Big Geospatial Data</em>, edited by Martin Werner and Yao-Yi Chiang. Springer.
 </div>
 <div id="ref-walker2024" class="csl-entry" role="listitem">
 Walker, Timothy D., and Caroline C. Ummenhofer. 2024. <span>“Extracting Global Maritime Weather Data from New England Whaling and Portuguese Navy Logbooks (1740-1960).”</span> <em>Mainsheet</em> 1: 108–23.

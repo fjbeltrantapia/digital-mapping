@@ -4,7 +4,7 @@ title: "Instructions"
 
 Below are the instructions to prepare the session in advance: 
 
-**1. Install R and RStudio**. **R** is a (free) statistical software and **RStudio** is an integrated interface that makes working with R easier. Bear in mind that you have to download and install both softwares: R and RStudio. The version you install depends on whether you are using Windows or Mac. Here is a [link](https://posit.co/download/rstudio-desktop/) to access them.
+**1. Install R and RStudio**. **R** is a (free) statistical software and **RStudio** is an integrated interface that makes working with R easier. Bear in mind that you have to download and install both programmes. Here are the links to download them: [R](https://cloud.r-project.org) and [RStudio](https://docs.posit.co/ide/user/download.html). The version you install depends on whether you are using Windows or Mac.
 
 **2. Install QGIS**. Although we will mostly be working with R, we will need QGIS for digitising spatial features manually (from historical maps). **QGIS** is a geographic information system (GIS) software, which is also free and open-source. You can find the instructions to download and install QGIS [here](https://www.qgis.org).
 

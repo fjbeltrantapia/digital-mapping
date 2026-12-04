@@ -2,9 +2,9 @@
 title: "Sources of spatial data"
 ---
 
-Below you can find a curated set of varied datasets that you can use for the class assignment and your own research projects. Please make sure to read the underlying documentation describing the information. The list is obviously highly selected based on my own interests and availability, so you are also free to choose your own sources.
+Below you can find a curated set of varied data sets that you can use for the class assignment and your own research projects. Please make sure to read the underlying documentation describing the information. The list is obviously highly selected based on my own interests and availability, so you are also free to choose your own sources.
 
-Different R packages also make it easy to import spatial objects. For instance, the packages `geodata`, `spData`, `rnaturalearth` or `maps` facilitate access to climate, crops, elevation, land use, soil, administrative boundaries and other data (@moraga2023 surveys some of these packages [here](https://www.paulamoraga.com/book-spatial/r-packages-to-download-open-spatial-data.html)). National agencies will also have shapefiles with all settlements and many other spatial features. [GeoNorge](https://www.geonorge.no), for instance, provides thousands of shapefiles and raster files for Norway.
+Different R packages also make it easy to import spatial objects. For instance, the packages `geobounds`, `geodata`, `spData`, `rnaturalearth` or `maps` facilitate access to administrative boundaries, climate, crops, elevation, land use, soil, and many other spatial data (@moraga2023 surveys some of these packages [here](https://www.paulamoraga.com/book-spatial/r-packages-to-download-open-spatial-data.html)). National agencies will also have shapefiles with all settlements and many other spatial features. [GeoNorge](https://www.geonorge.no), for instance, provides thousands of shapefiles and raster files for Norway.
 
 ## Shapefiles
 
