@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Digitising old maps with QGIS – Digital mapping for the humanities and the social sciences - HIST8872</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -24,7 +27,6 @@ ul.task-list li input[type="checkbox"] {
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -52,15 +54,14 @@ div.csl-indent {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7880cef56e955c5515e49ec1267627d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-101e0f98b87bbe2e90e74b13a7dcdce5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -100,8 +101,6 @@ div.csl-indent {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Digital mapping for the humanities and the social sciences - HIST8872</span>
     </a>
@@ -160,10 +159,6 @@ div.csl-indent {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
-      <a href="./index.html" class="sidebar-logo-link">
-      </a>
-      </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -296,7 +291,7 @@ div.csl-indent {
 
 
 <p>Creating spatial objects (shapefiles) from old maps, aerial pictures or satellite images involves two steps: (1) geo-referencing the image itself, that is, adding real-world spatial coordinates to the image, and (2) digitising the spatial features you are interested in using dots, lines or polygons (creating a shapefile).</p>
-<p>Although this process can be done using R, it is more intuitive using specific GIS software such as <a href="https://qgis.org">QGIS</a> or <a href="https://arcgis.com/index.html">ArcGIS</a>. The <a href="https://programminghistorian.org/en/lessons/vector-layers-qgis">Programming Historian</a> and the <a href="https://geospatialhistorian.wordpress.com">Geospatial Historian</a> offer great tutorials both in QGIS and ArcGIS <span class="citation" data-cites="clifford2013 gregory2007">(<a href="#ref-clifford2013" role="doc-biblioref">Clifford, MacFadyen, and Macfarlane 2013</a>; see also <a href="#ref-gregory2007" role="doc-biblioref">Gregory and Ell 2007</a>)</span>. Manually digitising points, lines or polygons is time-consuming. Recent advances in computational methods enable automatically extracting digital versions from scanned images of historical maps, aerial photos or satellite images. You can find more details in <span class="citation" data-cites="hosseini2021">Hosseini et al. (<a href="#ref-hosseini2021" role="doc-biblioref">2021</a>)</span>, <span class="citation" data-cites="combes2022">Combes, Gobillon, and Zylberberg (<a href="#ref-combes2022" role="doc-biblioref">2022</a>)</span>, <span class="citation" data-cites="litvine2024">Litvine et al. (<a href="#ref-litvine2024" role="doc-biblioref">2024</a>)</span>, or <span class="citation" data-cites="mcdonough2024">McDonough (<a href="#ref-mcdonough2024" role="doc-biblioref">2024</a>)</span>.</p>
+<p>Although this process can be done using R, it is more intuitive using specific GIS software such as <a href="https://qgis.org">QGIS</a> or <a href="https://arcgis.com/index.html">ArcGIS</a>. The <a href="https://programminghistorian.org/en/lessons/vector-layers-qgis">Programming Historian</a> and the <a href="https://geospatialhistorian.wordpress.com">Geospatial Historian</a> offer great tutorials both in QGIS and ArcGIS <span class="citation" data-cites="clifford2013 gregory2007">(<a href="#ref-clifford2013" role="doc-biblioref">Clifford et al. 2013</a>; see also <a href="#ref-gregory2007" role="doc-biblioref">Gregory and Ell 2007</a>)</span>. Manually digitising points, lines or polygons is time-consuming. Recent advances in computational methods enable automatically extracting digital versions from scanned images of historical maps, aerial photos or satellite images. You can find more details in <span class="citation" data-cites="hosseini2021">Hosseini et al. (<a href="#ref-hosseini2021" role="doc-biblioref">2021</a>)</span>, <span class="citation" data-cites="combes2022">Combes et al. (<a href="#ref-combes2022" role="doc-biblioref">2022</a>)</span>, <span class="citation" data-cites="litvine2024">Litvine et al. (<a href="#ref-litvine2024" role="doc-biblioref">2024</a>)</span>, or <span class="citation" data-cites="mcdonough2024">McDonough (<a href="#ref-mcdonough2024" role="doc-biblioref">2024</a>)</span>.</p>
 <p>Here, we will be using <strong>QGIS</strong>, a geographic information system (GIS) software, which is free and open-source. This type of GIS application consists of a graphical user interface that can be manipulated using menus and toolbars, as well as dragging shape or raster files into the main window. It is therefore a more intuitive way of interacting with spatial object. You can find the instructions to download and install QGIS <a href="https://www.qgis.org">here</a>.</p>
 <p>In this session, we will digitise the buildings contained in this map of Trondheim from 1916 (you have it in the course materials).</p>
 <div class="figure-content">
@@ -393,9 +388,9 @@ div.csl-indent {
 </section>
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-clifford2013" class="csl-entry" role="listitem">
-Clifford, Jim, Josh MacFadyen, and Daniel Macfarlane. 2013. <span>“Creating New Vector Layers in QGIS 2.0.”</span> https://doi.org/<a href="https://doi.org/10.46430/phen0034">https://doi.org/10.46430/phen0034</a>.
+Clifford, Jim, Josh MacFadyen, and Daniel Macfarlane. 2013. <em>Creating New Vector Layers in QGIS 2.0</em>. Vol. 2. https://doi.org/<a href="https://doi.org/10.46430/phen0034">https://doi.org/10.46430/phen0034</a>.
 </div>
 <div id="ref-combes2022" class="csl-entry" role="listitem">
 Combes, Pierre-Philippe, Laurent Gobillon, and Yanos Zylberberg. 2022. <span>“Urban Economics in a Historical Perspective: Recovering Data with Machine Learning.”</span> <em>Regional Science and Urban Economics</em> 94: 103711.
@@ -407,10 +402,10 @@ Gregory, Ian N., and Paul S. Ell. 2007. <span>“GIS and Its Role in Historical 
 Hosseini, Kasra, Daniel C. S. Wilson, Kaspar Beelen, and Katherine McDonough. 2021. <span>“MapReader: A Computer Vision Pipeline for the Semantic Exploration of Maps at Scale.”</span> <em>arXiv</em> 2111.15592. <a href="https://doi.org/10.48550/arXiv.2111.15592">https://doi.org/10.48550/arXiv.2111.15592</a>.
 </div>
 <div id="ref-litvine2024" class="csl-entry" role="listitem">
-Litvine, Alexis D., Arthur Starzec, Rehmana Younis, Yannick Faula, Mickaël Coustaty, Leigh Shaw-Taylor, and Véronique Églin. 2024. <span>“Built-up Areas of Nineteenth-Century Britain. An Integrated Methodology for Extracting High-Resolution Urban Footprints from Historical Maps.”</span> <em>Historical Methods: A Journal of Quantitative and Interdisciplinary History</em> 57 (1): 1–19. <a href="https://doi.org/10.1080/01615440.2024.2324163">https://doi.org/10.1080/01615440.2024.2324163</a>.
+Litvine, Alexis D., Arthur Starzec, Rehmana Younis, et al. 2024. <span>“Built-up Areas of Nineteenth-Century Britain. An Integrated Methodology for Extracting High-Resolution Urban Footprints from Historical Maps.”</span> <em>Historical Methods: A Journal of Quantitative and Interdisciplinary History</em> 57 (1): 1–19. <a href="https://doi.org/10.1080/01615440.2024.2324163">https://doi.org/10.1080/01615440.2024.2324163</a>.
 </div>
 <div id="ref-mcdonough2024" class="csl-entry" role="listitem">
-McDonough, Katherine. 2024. <span>“Maps as Data.”</span> In <em>Computational Humanities</em>, edited by Lauren Tilton, David Mimno, and Jessica Marie Johnson, 99–126. University of Minnesota Press.
+McDonough, Katherine. 2024. <span>“Maps as Data.”</span> In <em>Computational Humanities</em>, edited by Lauren Tilton, David Mimno, and Jessica Marie Johnson. University of Minnesota Press.
 </div>
 </div></section><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
 

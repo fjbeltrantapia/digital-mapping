@@ -8,3 +8,4 @@
 
 course-materials/
 **/*.quarto_ipynb
+data/census-1910/census-1910.txt

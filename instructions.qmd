@@ -8,7 +8,7 @@ Below are the instructions to prepare the session in advance:
 
 **2. Install QGIS**. Although we will mostly be working with R, we will need QGIS for digitising spatial features manually (from historical maps). **QGIS** is a geographic information system (GIS) software, which is also free and open-source. You can find the instructions to download and install QGIS [here](https://www.qgis.org).
 
-**3. Download the course materials** (available in Blackboard). These include the [datasets]{.underline} we will be working with and the [R scripts]{.underline} containing the code to map the information they contain (or extract other spatial information). Create a dedicated folder to this session in your computer. Name it `mapping` and store these files in separate folders (named `data` and `scripts`, respectively) within the folder `mapping`.
+**3. Download the course materials** (available in [Canvas](https://i.ntnu.no/canvas-student)). These include the datasets we will be working with and the [R scripts]{.underline} containing the code to map the information they contain (or extract other spatial information). The [datasets]{.underline} are contained in a zipped file named "data.zip". The [R scripts]{.underline} are the three files with the extension ".R". Create a dedicated folder to this session in your computer. Name it `mapping` and store these files in separate folders named `data` and `scripts`, respectively (within the folder `mapping`).
 
 **5. Get familiar with R and RStudio** by opening **RStudio** and following the instructions in the [Intro to R](get-r.html) section.  
   

@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Mapping life in Norway c.&nbsp;1910 – Digital mapping for the humanities and the social sciences - HIST8872</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-9740d911b7302bde6b258944d591d507.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Digital mapping for the humanities and the social sciences - HIST8872</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> <i class="bi bi-fa-home" role="img">
+</i> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./instructions.html"> <i class="bi bi-fa-list-ul" role="img">
+</i> 
+<span class="menu-text">Instructions</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./get-r.html"> <i class="bi bi-fa-book" role="img">
+</i> 
+<span class="menu-text">Intro to R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./coursework.html"> 
+<span class="menu-text">Coursework</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./other-data.html"> 
+<span class="menu-text">Spatial data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./further-readings.html"> 
+<span class="menu-text">Further readings</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#question-1" id="toc-question-1" class="nav-link active" data-scroll-target="#question-1">Question 1</a></li>
+  <li><a href="#question-2" id="toc-question-2" class="nav-link" data-scroll-target="#question-2">Question 2</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Mapping life in Norway c.&nbsp;1910</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Case-study</strong></p>
+<p>This assignment explores both the 1910 Norwegian census and the newspapers published in Norway during that year. The aim is to be able to map the information contained in those sources. In the process, we will also practice the crucial skill of “cleaning” data, that is, making it ready for subsequent analyses.</p>
+<section id="question-1" class="level3">
+<h3 class="anchored" data-anchor-id="question-1">Question 1</h3>
+<p>Census are a crucial source of information about the demographic and socio-economic characteristics of the society performing the enumeration. The image below provides a sample of the 1910 Norwegian census. Organised by households, it includes name and surname, sex, age, place of birth and residence, marital status, occupation and religion, among other information. Many other details can also be inferred, such as the position in the household or the number (and type) of people residing in each household. You can, for instance, count how many children were residing with the family. This information has been digitised in full by the <a href="https://rhd.uit.no">Norwegian Historical Data Center</a> hosted at UiT. You can find the a curated version of this data set in Blackboard. Given that it is stored as a .txt file, you will need to import it into R using the function <code>read_delim()</code> and specifying the following argument <code>delim = "\t"</code>. In total in contains information on the almost 2.5 million people living in Norway at that time.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/norge-census-1910-cut.png" style="width:100.0%;height:100.0%" class="figure-img"></p>
+<figcaption>Sample of the 1910 Norwegian census. Source: Digital Arkivet.</figcaption>
+</figure>
+</div>
+<p>This exercise requires mapping the variation in early marriage in 1910 using municipalities as the unit of analysis. A way to look into early marriage using the census is to compute the percentage of the population aged 16-20 who was married (or widowed). Note that most variables are formated as “string” even when they are numerical, so they need to be formated properly first using <code>as.numeric()</code>. The shapefile containing the Norwegian municipalities at that time can be found in Blackboard.</p>
+</section>
+<section id="question-2" class="level3">
+<h3 class="anchored" data-anchor-id="question-2">Question 2</h3>
+<p>The other source we will be using is the newspapers published in Norway in 1910. The <a href="https://www.nb.no/search?mediatype=aviser">National Biblioteket</a> has gathered thousands of these records. Instead of searching online, we will use the R package <a href="https://github.com/NationalLibraryOfNorway/dhlabR">dhlabR</a> to directly interact with the corpus. If you have trouble downloading this packages (due to its dependencies), you can use the .csv file with the corpus of newspapers that is in Blackboard.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/newspaper.png" style="width:100.0%;height:100.0%" class="figure-img"></p>
+<figcaption>Sample of a Norwegian newspaper: Afenposten (April 8, 1910). Source: National Biblioteket.</figcaption>
+</figure>
+</div>
+<p>Here, you will map the number of newspapers published in Norway in 1910 according to their place of publication. The corpus of newspapers can be retrieved using the <code>dhlabR</code> package. As well as this source, you will need a spatial object to be able to do the mapping. You can either use an already existing shapefile containing Norwegian locations or use the <code>geocoder</code> package to extract the geographic coordinates that are needed to create such a (point) shapefile.</p>
+<!--
+----
+
+# Solution
+
+
+::: {.cell}
+
+:::
+
+
+Let's start by importing the data set and exploring how it looks like (as well as clearing the environment and loading the `tidyverse` package). Quarto documents do not need to set the working directory: it is automatically defined to the same folder the .qmd file is located (the root folder). Given that the file is named `census-1910.txt` and is in my folder `data/census-1910`, the code below reads it into R. This is a text file and most fields are recorded as string variables encoded with UTF-8 and using tab as the separator. We are therefore using `read_delim()`, part of the tidyverse, to import this file, including the argument `delim = "\t"` to indicate that each field is separated by a tab.^[Defining the `locale` helps making sure the characters are properly encoded and recognised.] Typing the name of the newly created object `census` allows inspecting its contents but you can also use `glimpse()` to check how all fields look like.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+library(tidyverse)
+census <- read_delim("data/census-1910/census-1910.txt",
+                     delim = "\t",
+                     locale = locale(encoding = "UTF-8"))
+census
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 2,473,292 × 14
+   kommunenr husholdsnummer personnummer fornavn     etternavn kjonn sivilstatus
+   <chr>     <chr>          <chr>        <chr>       <chr>     <chr> <chr>      
+ 1 0101      001            003          "georg mar… lauritsen mann  ukjent     
+ 2 0101      001            002          "johanne k… johannes… kvin… gift       
+ 3 0101      001            004          "artur ema… johannes… mann  ugift      
+ 4 0101      001            002          "elise kri… hansen h… kvin… gift       
+ 5 0101      001            007          "leif     … nannestad mann  ukjent     
+ 6 0101      001            006          "karl rudo… eriksen   mann  ukjent     
+ 7 0101      001            003          "finn     … fossdal   mann  ukjent     
+ 8 0101      001            001          "karolina … spolander kvin… ugift      
+ 9 0101      001            006          "noomy    … larsen    kvin… ugift      
+10 0101      001            004          "sigrid   … nilsen    kvin… ugift      
+# ℹ 2,473,282 more rows
+# ℹ 7 more variables: yrke <chr>, fdag <chr>, fmaaned <chr>, faar <chr>,
+#   fsted <chr>, statsborgerskap <dbl>, religion <chr>
+```
+
+
+:::
+:::
+
+
+As you can see, the first three columns help situating each observation: municipality of residence, followed by the household number and the individual number within that household. It then includes personal information (name, surname, sex and civil status), followed by occupation and other information such as birtdate (separated in three columns: day, month and year of birth) and place of birth, nationality and religion. Note that many of these fields record numbers (instead of the actual value). This is because this information has been encoded to homogenise it and facilitate its use. You can find what these numbers mean in the file named "codebook.pdf".
+
+We are interested in age at marriage. Although there is no field recording age, the variable *faar* reports year of birth. It is always advisable to inspect the data, so there are no surprises. Given that *faar* is formated as a character field (string), it needs to be transformed into numerical if we want to take advantage of its numerical properties. 
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census <- census |> 
+  mutate(faar = as.numeric(faar))
+
+census |> 
+  ggplot(aes(x = faar)) + geom_histogram(binwidth = 5)
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-3-1.png){width=672}
+:::
+:::
+
+
+As you can see below, there are a bunch of observations whose year of birth is 0. As the codebook makes clear, this is a code for not having information (a missing value). If you check, they comprise 10,194 rows (observations). We could convert it into NA or just restrict the analysis excluding those observations using `filter(faar!=0)`. However, if we plot *faar* again, the graph looks weird because it extends before 1700 and beyond 2000. 
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census |> 
+  filter(faar!=0) |>
+  ggplot(aes(x = faar)) + geom_histogram(binwidth = 1)
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-4-1.png){width=672}
+:::
+:::
+
+
+Although we don't see columns there, they are there but they are minuscule because they refer to very few observations (whose numbers are negligible compared to the scale of the graph, in hundreds of thousands of observations). If you explored the data using `filter()`. you will see that there are observations with implausible birth years. In historical data sets, dirty data is all around. If we could, we would check the source and correct their values (if possible). Here we adopt a more lazy (call it practical) approach and simply disregard them. Given that the census is conducted in 1910, we only consider those with years of birth between 1800 and 1910.^[If you check, this involves disregarding only 79 observations, which is a minimal fraction of the full population.] Replicating the histogram above yields something more informative.^[Note that the amount of age-heaping is much smaller than what we observed in assignment 3. Norway in 1910 was a more numerically-skilled population than rural Spain in 1860.]
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census <- census |> 
+  filter(faar!=0) |>
+  filter(faar>=1800 & faar<=1910) 
+census |>
+  ggplot(aes(x = faar)) + geom_histogram(binwidth = 1)
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-5-1.png){width=672}
+:::
+:::
+
+
+This looks ok. Given that are interested in age of marriage, we can now derive their ages based their birth year and on knowing that the census was conducted in 1910.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census <- census |>
+  mutate(age = 1910-faar)
+census |>
+  ggplot(aes(x = age)) + geom_histogram(binwidth = 1)  
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-6-1.png){width=672}
+:::
+:::
+
+
+The information on who is married or not, marital status, is contained in the field *sivilstatus*. As shown below, this field contains five different categories:
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census |>
+  count(sivilstatus)
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 5 × 2
+  sivilstatus       n
+  <chr>         <int>
+1 enke         141120
+2 gift         782313
+3 skilt          1879
+4 ugift       1490838
+5 ukjent        46869
+```
+
+
+:::
+:::
+
+
+We therefore need to compute a dummy variable classifying the individuals as married (1) or not (0) using `if_else()` or `case_when()`. Being separated or a widow also implies having been married, so they should be classified accordingly. Note also that the category "ukjent" is better if codified as missing (NA), so we do not treat them as not married.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census <- census |> 
+  mutate(married = case_when(
+    sivilstatus %in% c("gift", "skilt", "enke") ~ 1,
+    sivilstatus=="ugift" ~ 0,
+    sivilstatus=="ukjent" ~ NA_integer_))
+census |>
+  count(married)
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 3 × 2
+  married       n
+    <dbl>   <int>
+1       0 1490838
+2       1  925312
+3      NA   46869
+```
+
+
+:::
+:::
+
+
+Let's now compute the percentage of the population age 16-20 who were already married. We restrict the analysis to that age-group and the calculate the average (the mean) of the variable *married*. Given that this is a variable that can be 0 or 1 at the individual level, the average of all those 0s and 1s in the fraction of the population classified as 1. If we want the percentage, we just multiply time 100.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census |>
+  filter(age>=16 & age<=20) |>
+  summarise(married = 100*mean(married, na.rm = TRUE)) 
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 1 × 1
+  married
+    <dbl>
+1    2.12
+```
+
+
+:::
+:::
+
+
+So 2.12 per cent of the Norwegian population aged 16-20 was married in 1910. This number however could be different in different regions or municipalities. Remember that the field *kommunern* classified each individual into the municipality they were residing. The variable *fsted* provides the municipality of birth. Instead of the actual names, this information is encoded into municipal codes. If you inspeac one of these fields, you will see all those codes. In total, there were 659 municipalities.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+census |>
+  count(kommunenr) 
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 659 × 2
+   kommunenr     n
+   <chr>     <int>
+ 1 0101      12381
+ 2 0102      10097
+ 3 0103      15930
+ 4 0104       8820
+ 5 0111       4343
+ 6 0112       1546
+ 7 0113       6550
+ 8 0114       1177
+ 9 0115       6102
+10 0116       5744
+# ℹ 649 more rows
+```
+
+
+:::
+:::
+
+
+Computing the percentage of the population who were married in each of these locations just involve replicating the code above but adding the `group_by()`, so the computations take place for each group (municipality here) separately. We store the results in a separate object.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+married_kom <- census |>
+  filter(age>=16 & age<=20) |>
+  group_by(kommunenr) |>
+  summarise(married = 100*mean(married, na.rm = TRUE))   
+married_kom
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 659 × 2
+   kommunenr married
+   <chr>       <dbl>
+ 1 0101         1.44
+ 2 0102         5.55
+ 3 0103         2.48
+ 4 0104         3.41
+ 5 0111         2.65
+ 6 0112         3.77
+ 7 0113         4.07
+ 8 0114         1   
+ 9 0115         4.97
+10 0116         3.26
+# ℹ 649 more rows
+```
+
+
+:::
+:::
+
+
+In the municipality with code "0101", 1.4 per cent of the population aged 16-20 was married. The other rows provide the same information for the remaining municipalities (up to 659). 
+
+This is the information we want to map. In order to do so, we need a spatial object with the municipal boundaries in 1910. We have that shapefile in the course materials ("kommuner_1910.shp"),^[As discussed in class, it actually refers to a bunch of files with the same name but different extensions.] so let's now import it using `read_sf()`, which is part of the package `sf`. We use the argument `options = "ENCODING=LATIN1"` to make sure we are able to read the Norwegian characters it contains.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+library(sf)
+kommuner_gis <- read_sf("data/census-1910/kommuner-1910/kommuner_1910.shp",
+                        options = "ENCODING=LATIN1")
+kommuner_gis
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+Simple feature collection with 659 features and 4 fields
+Geometry type: MULTIPOLYGON
+Dimension:     XY
+Bounding box:  xmin: -75755 ymin: 6450899 xmax: 1115157 ymax: 7940399
+CRS:           NA
+# A tibble: 659 × 5
+   KNR   FNR   KOMMNR KNAVN                                             geometry
+   <chr> <chr>  <int> <chr>                                       <MULTIPOLYGON>
+ 1 2028  20      2028 Vardø Landdistrikt (((1062720 7868900, 1059000 7869900, 1…
+ 2 2018  20      2018 Måsøy              (((852699 7871200, 855099 7871799, 853…
+ 3 2002  20      2002 Vardø              (((1097099 7886499, 1095999 7887899, 1…
+ 4 2027  20      2027 Nesseby            (((1019300 7870100, 1021000 7869200, 1…
+ 5 2022  20      2022 Lebesby            (((932994 7850312, 933399 7850499, 932…
+ 6 2020  20      2020 Kistrand           (((839300 7801900, 847600 7805600, 854…
+ 7 2015  20      2015 Hasvik             (((784566.5 7869636, 785100 7868900, 7…
+ 8 2030  20      2030 Sør-Varanger       (((1104173 7821415, 1104175 7821409, 1…
+ 9 2014  20      2014 Loppa              (((751699 7809099, 751899 7809899, 750…
+10 2021  20      2021 Karasjok           (((924126 7709658, 924208 7709576, 924…
+# ℹ 649 more rows
+```
+
+
+:::
+:::
+
+
+This is a curated shapefile that reconstructs the municipal boundaries in 1910. It contains 659 features (polygons) that, conveniently, match the number of municipalities that are also present in the 1910 census. As we can see above, we have columns with municipal and regional codes, as well as the name of the municipality itself. The column *geometry* contains the spatial coordinates necessary to map their contours. Let's check it using the package `tmap`.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+library(tmap)
+kommuner_gis |>
+  tm_shape() + tm_polygons(lwd = 0.2, col_alpha = 0.5)
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-13-1.png){width=672}
+:::
+:::
+
+
+Next step is to attach the information on municipal early marriage to this spatial object, so it can be mapped. Both objects have 659 features (rows) each. The fields containing the names of the municipalities are named differently: *KNR* in the GIS file and *kommunenr* in the census.^[The shapefile has actually 3 fields identifying the municipalities: 2 municipal codes (in string and numerical format, respectively) and 1 with their names.] We therefore merge the two objects using `full_join()` and those two fields as matching fields. Always check that the matching is what you expected. Not only the resulting object has the expected number of rows,^[Non-matched features from both objects would also be listed, thus increasing the number of rows.], but the code below shows that all rows have info on the early marriage rate.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+kommuner_gis <- kommuner_gis |>
+  full_join(married_kom, by = c("KNR" = "kommunenr"))
+
+kommuner_gis |> filter(is.na(married))
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+Simple feature collection with 0 features and 5 fields
+Geometry type: MULTIPOLYGON
+Bounding box:  xmin: NA ymin: NA xmax: NA ymax: NA
+CRS:           NA
+# A tibble: 0 × 6
+# ℹ 6 variables: KNR <chr>, FNR <chr>, KOMMNR <int>, KNAVN <chr>,
+#   geometry <MULTIPOLYGON>, married <dbl>
+```
+
+
+:::
+:::
+
+
+We can now map the information. 
+
+
+::: {.cell}
+
+```{.r .cell-code}
+kommuner_gis |>
+  tm_shape() + 
+  tm_polygons(fill = "married", lwd = 0.2, col_alpha = 0.5)
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-15-1.png){width=672}
+:::
+:::
+
+
+In 1910, early marriage was generally low all over Norway. On average, the percentage of the population marrying early was very small (2.1 per cent). However, there is substantial variation across the country. There are a few areas were the number of young people marrying early was higher in some inland municipalities and especially in the north where it could reach up to 14 per cent of the population aged 16-20). The code below lists the municipalities with the highest rates. 
+
+
+::: {.cell}
+
+```{.r .cell-code}
+kommuner_gis |>
+  select(KNAVN, married) |>
+  arrange(desc(married))
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+Simple feature collection with 659 features and 2 fields
+Geometry type: MULTIPOLYGON
+Dimension:     XY
+Bounding box:  xmin: -75755 ymin: 6450899 xmax: 1115157 ymax: 7940399
+CRS:           NA
+# A tibble: 659 × 3
+   KNAVN              married                                           geometry
+   <chr>                <dbl>                                     <MULTIPOLYGON>
+ 1 Vardø Landdistrikt   13.4  (((1062720 7868900, 1059000 7869900, 1056600 7869…
+ 2 Hølen                10    (((258609.2 6608938, 259762.5 6608768, 259875.3 6…
+ 3 Nordreisa             9.59 (((723191.2 7762654, 724548.1 7763458, 725697.7 7…
+ 4 Eid                   7.32 (((111612.5 6963580, 112511.3 6964767, 113399.4 6…
+ 5 Nord-Varanger         6.98 (((1019300 7870100, 1019800 7870600, 1022500 7873…
+ 6 Klinga                6.86 (((320300 7141100, 321400 7142500, 321485.7 71428…
+ 7 Måsøy                 6.67 (((852699 7871200, 855099 7871799, 853199 7872499…
+ 8 Hof                   6.60 (((224100 6601900, 224100 6599900, 221800 6600200…
+ 9 Vegusdal              6.52 (((89000 6510100, 89400 6512800, 91000 6512500, 9…
+10 Skedsmo               6.51 (((272900 6654899, 274700 6655300, 275100 6656500…
+# ℹ 649 more rows
+```
+
+
+:::
+:::
+
+
+The next step would be to know why these municipalities had such a high rates. As we learnt last week, one possibility is just chance. In small municipalities (with only a few young people), the fact that many of them married could be just a result of chance.^[The same way that the fact that there are municipalities with 0 people getting married before age 20 could also result merely from chance.] It would be therefore interesting to show confidence intervals to see whether those figures are "really" different from the other ones. Another possibility is selection bias. It is plausible that some single individuals had migrated, leaving more married ones, relatively speaking. In this case, what we are observing (higher marriage rates) are not the result of a particular cultural setting but of higher migration rates. Lastly, the observed patterns could reflect different behaviour: cultural values (shaped by tradition, religion, etc.) could influence the way people behaved in these areas and therefore explain their tendency to marry early. 
+
+----
+
+Let's now move on to newspapers and explore the media landscape in Norway in 1910. We retrieve the corpus from the National Biblioteket using the function `get_document_corpus()` (from the package `dhlabR`). I am going to assume that either the digitised collection is complete or, at least, representative of the universe of newspapers published in Norway at that time. It is however part of the historian's toolkit to practice source criticism and assess the potential biases in the existing material.^[Computational and quantitative analyses also help assessing those biases (detecting, for instance, systematic gaps in the source).] 
+
+Indicating 1910 and 1911 as `from_year` and `to_year` will return the newspapers published in 1910.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+library(dhlabR)
+news <- get_document_corpus(
+  doctype = "digavis", 
+  from_year = 1910, to_year = 1911,
+  lang = NULL,
+  limit = 50000)
+news |> glimpse()
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+Rows: 21,223
+Columns: 19
+$ dhlabid       <named list> 202609800, 201993023, 200790815, 201833898, 20247…
+$ urn           <named list> "URN:NBN:no-nb_digavis_nordtroenderen_null_null_1…
+$ title         <named list> "nordtroenderen", "arbeidet", "hedemarkensamtstid…
+$ authors       <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ oaiid         <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ sesamid       <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ isbn10        <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ city          <named list> "", "Bergen", "Hamar", "Nord-Aurdal", "", "Oslo",…
+$ timestamp     <named list> 19100909, 19100719, 19100202, 19100419, 19100321,…
+$ year          <named list> 1910, 1910, 1910, 1910, 1910, 1910, 1910, 1910, 1…
+$ publisher     <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ langs         <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ subjects      <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ ddc           <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ genres        <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ literaryform  <named list> "", "", "", "", "", "", "", "", "", "", "", "", "…
+$ doctype       <named list> "digavis", "digavis", "digavis", "digavis", "diga…
+$ ocr_creator   <named list> "nb", "nb", "nb", "nb", "nb", "nb", "nb", "nb", "…
+$ ocr_timestamp <named list> 20060101, 20060101, 20060101, 20060101, 20060101,…
+```
+
+
+:::
+:::
+
+
+The function returns a data set of 42,966 rows, which means that there are this number of texts associated to newspapers published 1910. We now structure the data frame, so we can work with it more easily, and keep only the variables that might be more useful: *dhlabid*, *title*, *year* and *city*. 
+
+
+::: {.cell}
+
+```{.r .cell-code}
+news <- news |>
+  as_tibble() |>
+  select(dhlabid, title, year, city) |>
+  mutate(dhlabid = map_int(dhlabid, 1),
+         title = map_chr(title, 1),
+         year = map_int(year, 1),
+         city = map_chr(city, 1))
+news
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 21,223 × 4
+     dhlabid title                       year city         
+       <int> <chr>                      <int> <chr>        
+ 1 202609800 nordtroenderen              1910 ""           
+ 2 201993023 arbeidet                    1910 "Bergen"     
+ 3 200790815 hedemarkensamtstidende      1910 "Hamar"      
+ 4 201833898 valdres                     1910 "Nord-Aurdal"
+ 5 202479142 landmandsposten             1910 ""           
+ 6 202621895 norskkundgjoerelsestidende  1910 "Oslo"       
+ 7 200866332 kongsbergdagblad            1910 "Kongsberg"  
+ 8 201950847 agderposten                 1910 "Arendal"    
+ 9 203678002 narviktidende               1910 ""           
+10 200311080 dagbladet                   1910 "Oslo"       
+# ℹ 21,213 more rows
+```
+
+
+:::
+:::
+
+
+The corpus has 21,223 newspapers. Feel free to explore the content of the different fields. As we can see, there is missing information in the variable *city*. It might sometimes be possible to infer that information from the *title* but let's proceed as it is. The code below computes the number of newspapers published in each location (*city*) in 1910. There are 54 *known* locations.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+news_city <- news |>
+  group_by(city) |>
+  summarise(obs = n())
+news_city |> filter(city!="")
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 54 × 2
+   city          obs
+   <chr>       <int>
+ 1 Arendal       300
+ 2 Bergen       1091
+ 3 Bodø          219
+ 4 Bærum         100
+ 5 Drammen       197
+ 6 Eigersund     102
+ 7 Farsund       102
+ 8 Fredrikstad   303
+ 9 Gjøvik        297
+10 Grimstad      151
+# ℹ 44 more rows
+```
+
+
+:::
+:::
+
+
+We now have an object containing a list of locations and the number of newspapers published in each of them in 1910.
+
+In order to map this information, we need a spatial object with municipal boundaries (polygons) or simple points in space (dots). Given the type of information we have, dots might be better because we can visualise importance by increasing the size of the dot.
+
+It would be relatively easy to find a shapefile with Norwegian locations online. This would be a reliable method because we would know that they spatial locations are correct. We could then joint the two pieces of information as we have done above. The names in the matching fields should correspond (unless you perform a fuzzy matching), so some cleaning would be perhaps required.
+
+Instead we are going to obtain the coordinates for those locations using the package `tidygeocoder`. In order to improve the chances that the geocoding tool finds the locations accurately, we are going to provide more information. Here, we are just adding that they are all in Norway but we could also indicate the region they belong to if we had that information.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+library(tidygeocoder)
+
+news_city <- news_city |> 
+  filter(city!="") |>
+  mutate(city = str_trim(city),
+         city = paste(city, ", Norway", sep = ""))
+news_city
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 54 × 2
+   city                  obs
+   <chr>               <int>
+ 1 Arendal, Norway       300
+ 2 Bergen, Norway       1091
+ 3 Bodø, Norway          219
+ 4 Bærum, Norway         100
+ 5 Drammen, Norway       197
+ 6 Eigersund, Norway     102
+ 7 Farsund, Norway       102
+ 8 Fredrikstad, Norway   303
+ 9 Gjøvik, Norway        297
+10 Grimstad, Norway      151
+# ℹ 44 more rows
+```
+
+
+:::
+:::
+
+
+We are now ready to use `geocode()` to automatically retrieve the spatial coordinates of our list of locations. We are using the `osm` geocoding service and requesting `full_results` makes it easy to double-check what kind of locations we have got (more details in the course materials: mapping.pdf). 
+-->
+<!-- To make sure I replicate the same results, I saved the results news_city_geo |> 
+  select(city, obs, lat, long, place_id) |>
+  write_csv("data-assign/newspapers-1910/city-locations.csv")
+  so I do not evaluate this
+-->
+<!--
+
+::: {.cell}
+
+```{.r .cell-code}
+news_city_geo <- news_city |>
+  geocode(city, method = "osm", full_results = TRUE)
+```
+:::
+
+
+
+::: {.cell}
+
+:::
+
+
+The results seem to be ok. We now have two columns, *lat* and *long* with the spatial coordinates we needed. We are going to assume that this is ok but you should check (one way of checking is by mapping them).
+
+
+::: {.cell}
+
+```{.r .cell-code}
+news_city_geo
+```
+
+::: {.cell-output .cell-output-stdout}
+
+```
+# A tibble: 54 × 5
+   city                  obs   lat  long  place_id
+   <chr>               <dbl> <dbl> <dbl>     <dbl>
+ 1 Arendal, Norway       300  58.4  8.95 150442117
+ 2 Bergen, Norway       1091  60.4  5.33 148836463
+ 3 Bodø, Norway          219  67.3 14.4  251103233
+ 4 Bærum, Norway         100  59.9 10.5  151036891
+ 5 Drammen, Norway       197  59.7 10.2  149111735
+ 6 Eigersund, Norway     102  58.4  5.93 147122324
+ 7 Farsund, Norway       102  58.0  6.58 147965570
+ 8 Fredrikstad, Norway   303  59.2 10.9  151251942
+ 9 Gjøvik, Norway        297  60.9 10.5  149509765
+10 Grimstad, Norway      151  58.3  8.71 151624528
+# ℹ 44 more rows
+```
+
+
+:::
+:::
+
+
+This is a regular object but it now contains two columns with the xy coordinates (longitude/latitude). We can now transform it into a spatial object using this information and assigning a Coordinate Reference System. Given that the spatial coordinates are obtained from a global repository, we are going to use the WGS84 geographic coordinate system (`EPSG:4326`).^[This GCS is the standard for GPS and uses latitude and longitude in decimal degrees to define locations on Earth's surface. We can always transform the crs to one more appropriate for continental Norway later: e.g. ETRS89 / UTM zone 33N (EPSG:25833).]
+
+
+::: {.cell}
+
+```{.r .cell-code}
+news_city_geo <- news_city_geo |>
+  filter(!is.na(lat)) |>
+  st_as_sf(coords = c("long", "lat"), crs = 4326) 
+```
+:::
+
+
+We can then map it, indicating that we want the size of the dots to change according to the number of newspapers published in 1910 (column *obs*). As mentioned above, mapping the locations also allow checking whether the map looks ok.^[You could for instance use `tm_text()` to add labels with the city names to the map.]
+
+
+::: {.cell}
+
+```{.r .cell-code}
+news_city_geo |>
+  tm_shape() +
+  tm_dots(fill = "red", fill_alpha = 0.5,
+          size = "obs",
+          size.scale = tm_scale_continuous(
+            ticks = c(50, 250, 1000, 2000, 3000, 4000)))
+```
+
+::: {.cell-output-display}
+![](mapping-norway-1910_files/figure-html/unnamed-chunk-25-1.png){width=672}
+:::
+:::
+
+
+This looks quite ok but we need a reference, so the reader can better situate these locations to the Norwegian context. We could use the Norwegian municipalities or get one from the package `geobounds`. We do the latter, so you can learn how to obtain any country (or several) in the world. The function `gb_get_adm0()` returns the national boundaries of the defined country.^[Other functions, such as gb_get_adm1() or gb_get_adm2(), up to 5, provide lower level administrative boundaries (regions, districts, municipalities, etc. depending on the country).] We include the argument `simplified = TRUE`: we sacrifice some precision in how the boundaries are draws, so the file is smaller and therefore easier to handle (this is advisable for Norway given all the fjords). Lastly, we also make sure they are in the same CRS.^[Otherwise, use `st_transform()` to change one of them based on the other.]
+
+
+::: {.cell}
+
+```{.r .cell-code}
+# install.packages("geobounds")
+library(geobounds)
+norway <- gb_get_adm0(country = "Norway", simplified = TRUE)
+st_crs(norway)==st_crs(news_city_geo)
+```
+:::
+
+
+We can now replicate the map adding the Norwegian boundaries. It is sometimes advisable to have polygons as the first layer and the points as the second one. Feel free also to play with the aesthetics of the map until you find one that satisfies you.
+
+
+::: {.cell}
+
+```{.r .cell-code}
+tm_shape(norway) + tm_borders(lwd = 0.2) +
+  tm_shape(news_city_geo) +
+  tm_bubbles(fill = "red", fill_alpha = 0.5,
+             col = "red", col_alpha = 0.5,
+             size = "obs",
+             size.scale = tm_scale_continuous(
+               ticks = c(50, 250, 1000, 2000, 3000, 4000)))
+```
+:::
+
+
+And that's it. Here you have a map with the intensity of newspaper publications in 1910. Recall that there were many documents that did not have information on the city of publication, so this is not a full picture of this phenomenon. More work could be done trying to assign a location to those newspapers (if possible). In any case, this is quite informative.
+-->
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
